@@ -1,0 +1,40 @@
+.hero {
+  background-color: @color-secundario;
+  padding: 80px 40px;
+  text-align: center;
+
+  .hero-content {
+    max-width: 600px;
+    margin: 0 auto;
+
+    h2 {
+      color: @color-blanco;
+      font-size: 40px;
+      margin: 0 0 15px 0;
+    }
+
+    p {
+      color: lighten(@color-secundario, 45%);
+      font-size: 18px;
+      margin: 0 0 25px 0;
+    }
+
+    .hero-btn {
+      display: inline-block;
+      background-color: @color-primario;
+      color: @color-blanco;
+      text-decoration: none;
+      padding: 12px 30px;
+      border-radius: 6px;
+      font-weight: bold;
+
+      &:hover {
+        background-color: lighten(@color-primario, 10%);
+      }
+
+      &:active {
+        background-color: darken(@color-primario, 5%);
+      }
+    }
+  }
+}
